@@ -2,7 +2,6 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sasuke44LQ-181717?style=for-the-badge&logo=github)](https://github.com/Sasuke44LQ)
 [![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Sasuke44LQ.Sasuke44LQ)](https://github.com/Sasuke44LQ)
-[![Top Languages](https://img.shields.io/github/languages/top/Sasuke44LQ/Sasuke44LQ?style=for-the-badge)](https://github.com/Sasuke44LQ)
 
 
 ## 🚀 About Me
@@ -17,7 +16,7 @@ I'm a developer building engaging web applications, robust backend systems, and 
 
 ## ✨ Highlights
 
-![Skills Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&width=650&lines=Java+%7C+C%23+%7C+C%2B%2B+%7C+Games+%7C+Web+%7C+Backend)
+![Skills Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&width=650&lines=Java+%7C+C%23+%7C+C%2B%2B+%7C+Rust+%7C+Games+%7C+Web+%7C+Backend)
 
 ## 🛠️ Tech Stack
 
@@ -62,27 +61,25 @@ Keep this profile up to date with my latest contributions, language trends, and 
   <a href="https://github.com/Sasuke44LQ?tab=repositories"><img alt="Repositories" src="https://badgen.net/github/repos/Sasuke44LQ" /></a>
 </div>
 
-### 📌 Most Used Language
-My most used language on GitHub is currently **Rust**, with a strong focus on web development, backend systems, and game-related projects.
+### 🦀 Rust
+I work with **Rust** alongside web development, backend systems, and game-related projects.
 
 ## 🌟 Featured Projects
 
-### [Course Portal](https://github.com/Sasuke44LQ)
-A web platform for managing courses, students, and content using Java, Spring Boot, and React.
+### [TaskManager](https://github.com/Sasuke44LQ/TaskManager)
+A Python system monitor with console and GUI versions, real-time resource tracking, and process management.
 
-### [Performance Dashboard](https://github.com/Sasuke44LQ)
-An interactive dashboard showing real-time metrics using APIs, JavaScript, and modern visualizations.
+### [Administracion](https://github.com/Sasuke44LQ/Administracion)
+A web application for managing users, with SQLite storage, profile photos, and a REST API.
 
-### [Game / Simulation](https://github.com/Sasuke44LQ)
-A game and simulation project built with C#, C++, and real-time rendering tools.
+### [Matrices-y-Vectores-web](https://github.com/Sasuke44LQ/Matrices-y-Vectores-web)
+An educational web tool for matrix and vector operations.
 
-## � Contact
+## 📫 Contact
 
 <div align="center">
   <a href="mailto:sasuke44lq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/sasuke44lq"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/sasuke44lq"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://sasuke44lq.dev"><img src="https://img.shields.io/badge/Portfolio-FF6B6B?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" /></a>
 </div>
 
 > I am available for web development, game projects, and high-performance backend software. Let's connect and build something great! 🚀
