@@ -1,89 +1,47 @@
-# 👋 Hi, I'm Sasuke44LQ
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:06B6D4&height=190&section=header&text=Sasuke44LQ&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=35" alt="Sasuke44LQ" width="100%" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Sasuke44LQ-181717?style=for-the-badge&logo=github)](https://github.com/Sasuke44LQ)
-[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=Sasuke44LQ.Sasuke44LQ)](https://github.com/Sasuke44LQ)
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1200&color=2563EB&center=true&vCenter=true&width=760&height=48&lines=Full-Stack+Development;Backend+Systems+%26+APIs;Web+Applications+%26+Interactive+Software" alt="Full-stack development, backend systems, and interactive software" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/Sasuke44LQ"><img src="https://img.shields.io/badge/GitHub-Sasuke44LQ-181717?style=flat-square&logo=github" alt="GitHub: Sasuke44LQ" /></a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Sasuke44LQ.Sasuke44LQ" alt="Profile visitors" />
+</p>
 
-## 🚀 About Me
+## About
 
-I'm a developer building engaging web applications, robust backend systems, and interactive experiences. I work with Java, C#, and C++, and I have completed projects related to game development and real-time simulations.
+I’m a software developer focused on full-stack web applications, backend services, and interactive software. I build Java/Spring Boot and Express backends, develop web interfaces with JavaScript/TypeScript and React, and create Python tools such as system monitors. My broader toolkit includes Rust, C#, C++, Unity, REST APIs, Docker, Git, and Linux.
 
-### 🌟 What I do
-- 💻 Full-stack web development with Java, Spring Boot, React, and REST APIs
-- 🕹️ Game development and interactive experiences using C# and C++
-- 🌐 Modern UI design and responsive user experiences
-- 🚀 Scalable backend engineering, microservices, and automation
-
-## ✨ Highlights
-
-![Skills Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=500&width=650&lines=Java+%7C+C%23+%7C+C%2B%2B+%7C+Rust+%7C+Games+%7C+Web+%7C+Backend)
-
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Programming Languages
-![Java](https://img.shields.io/badge/Java-5382A1?style=for-the-badge&logo=java&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cs,cpp,rust,python,js,ts&theme=light" alt="Java, C#, C++, Rust, Python, JavaScript, and TypeScript" />
+</p>
+<p align="center"><sub>Java · C# · C++ · Rust · Python · JavaScript · TypeScript</sub></p>
 
 ### Frameworks & Web
-![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=spring,react,express,unity,html,css&theme=light" alt="Spring Boot, React, Express, Unity, HTML5, and CSS3" />
+</p>
+<p align="center"><sub>Spring Boot · React · Express · Unity · HTML5 · CSS3</sub></p>
 
 ### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,docker,vscode,linux&theme=light" alt="Git, Docker, Visual Studio Code, and Linux" />
+</p>
+<p align="center"><sub>Git · Docker · VS Code · Linux</sub></p>
 
-## 📊 GitHub Stats
 
-Keep this profile up to date with my latest contributions, language trends, and activity.
 
-<div align="center">
-  <img alt="GitHub profile details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sasuke44LQ&theme=tokyonight" />
-</div>
 
-<div align="center" style="margin-top: 20px;">
-  <img alt="Repository language breakdown" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Sasuke44LQ&theme=tokyonight" />
-</div>
 
-<div align="center" style="margin-top: 20px;">
-  <a href="https://github.com/Sasuke44LQ?tab=followers"><img alt="GitHub Followers" src="https://img.shields.io/github/followers/Sasuke44LQ?label=Followers&style=social" /></a>
-  <a href="https://github.com/Sasuke44LQ"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Sasuke44LQ?style=social" /></a>
-  <a href="https://github.com/Sasuke44LQ?tab=repositories"><img alt="Repositories" src="https://badgen.net/github/repos/Sasuke44LQ" /></a>
-</div>
+## Contact
 
-### 🦀 Rust
-I work with **Rust** alongside web development, backend systems, and game-related projects.
-
-## 🌟 Featured Projects
-
-### [TaskManager](https://github.com/Sasuke44LQ/TaskManager)
-A Python system monitor with console and GUI versions, real-time resource tracking, and process management.
-
-### [Administracion](https://github.com/Sasuke44LQ/Administracion)
-A web application for managing users, with SQLite storage, profile photos, and a REST API.
-
-### [Matrices-y-Vectores-web](https://github.com/Sasuke44LQ/Matrices-y-Vectores-web)
-An educational web tool for matrix and vector operations.
-
-## 📫 Contact
-
-<div align="center">
-  <a href="mailto:sasuke44lq@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linkedin.com/in/sasuke44lq"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</div>
-
-> I am available for web development, game projects, and high-performance backend software. Let's connect and build something great! 🚀
-
----
-
-⭐ **If you like my profile, give it a star!** ⭐
+<p align="center">
+  <a href="mailto:sasuke44lq@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linkedin.com/in/sasuke44lq"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
